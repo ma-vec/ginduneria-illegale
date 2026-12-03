@@ -1,62 +1,62 @@
 {
   "ESG": {
-    "value": 162060.04,
-    "previous": 159684.73,
-    "change": 1.49,
-    "lastUpdate": "2026-12-02"
+    "value": 164450.43,
+    "previous": 162060.04,
+    "change": 1.48,
+    "lastUpdate": "2026-12-03"
   },
   "EMERGING": {
-    "value": 1260894.98,
-    "previous": 1231342.75,
-    "change": 2.4,
-    "lastUpdate": "2026-12-02"
+    "value": 1292417.35,
+    "previous": 1260894.98,
+    "change": 2.5,
+    "lastUpdate": "2026-12-03"
   },
   "ART": {
-    "value": 3530527.52,
-    "previous": 3468101.69,
-    "change": 1.8,
-    "lastUpdate": "2026-12-02"
+    "value": 3579954.91,
+    "previous": 3530527.52,
+    "change": 1.4,
+    "lastUpdate": "2026-12-03"
   },
   "SEA": {
-    "value": 100178732.63,
-    "previous": 97735348.91,
+    "value": 102683200.95,
+    "previous": 100178732.63,
     "change": 2.5,
-    "lastUpdate": "2026-12-02"
+    "lastUpdate": "2026-12-03"
   },
   "TRADITION": {
-    "value": 162060.04,
-    "previous": 159684.73,
-    "change": 1.49,
-    "lastUpdate": "2026-12-02"
+    "value": 164450.43,
+    "previous": 162060.04,
+    "change": 1.48,
+    "lastUpdate": "2026-12-03"
   },
   "BOTANICALS": {
-    "value": 38565063.02,
-    "previous": 37624451.73,
+    "value": 39529189.6,
+    "previous": 38565063.02,
     "change": 2.5,
-    "lastUpdate": "2026-12-02"
+    "lastUpdate": "2026-12-03"
   },
   "NORDIC": {
-    "value": 1502.38,
-    "previous": 1486.03,
+    "value": 1518.91,
+    "previous": 1502.38,
     "change": 1.1,
-    "lastUpdate": "2026-12-02"
+    "lastUpdate": "2026-12-03"
   },
   "EXPLORATION": {
-    "value": 17.95,
-    "previous": 18.09,
-    "change": -0.8,
-    "lastUpdate": "2026-12-02"
+    "value": 17.91,
+    "previous": 17.95,
+    "change": -0.2,
+    "lastUpdate": "2026-12-03"
   },
   "LUXURY": {
-    "value": 48985750.78,
-    "previous": 47744396.47,
+    "value": 50259380.3,
+    "previous": 48985750.78,
     "change": 2.6,
-    "lastUpdate": "2026-12-02"
+    "lastUpdate": "2026-12-03"
   },
   "HERITAGE": {
-    "value": 15.39,
-    "previous": 15.42,
-    "change": -0.2,
-    "lastUpdate": "2026-12-02"
+    "value": 15.3,
+    "previous": 15.39,
+    "change": -0.6,
+    "lastUpdate": "2026-12-03"
   }
 }
