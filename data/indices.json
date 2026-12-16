@@ -1,62 +1,62 @@
 {
   "ESG": {
-    "value": 205939.89,
-    "previous": 202921.43,
-    "change": 1.49,
-    "lastUpdate": "2026-12-15"
+    "value": 209080.47,
+    "previous": 205939.89,
+    "change": 1.52,
+    "lastUpdate": "2026-12-16"
   },
   "EMERGING": {
-    "value": 1674465.98,
-    "previous": 1644858.53,
+    "value": 1704606.37,
+    "previous": 1674465.98,
     "change": 1.8,
-    "lastUpdate": "2026-12-15"
+    "lastUpdate": "2026-12-16"
   },
   "ART": {
-    "value": 4903190.87,
-    "previous": 4816493.98,
-    "change": 1.8,
-    "lastUpdate": "2026-12-15"
+    "value": 5025770.64,
+    "previous": 4903190.87,
+    "change": 2.5,
+    "lastUpdate": "2026-12-16"
   },
   "SEA": {
-    "value": 149400356.53,
-    "previous": 145756445.4,
+    "value": 153135365.44,
+    "previous": 149400356.53,
     "change": 2.5,
-    "lastUpdate": "2026-12-15"
+    "lastUpdate": "2026-12-16"
   },
   "TRADITION": {
-    "value": 205939.89,
-    "previous": 202921.43,
-    "change": 1.49,
-    "lastUpdate": "2026-12-15"
+    "value": 209080.47,
+    "previous": 205939.89,
+    "change": 1.52,
+    "lastUpdate": "2026-12-16"
   },
   "BOTANICALS": {
-    "value": 57513546.19,
-    "previous": 56110776.77,
+    "value": 58951384.84,
+    "previous": 57513546.19,
     "change": 2.5,
-    "lastUpdate": "2026-12-15"
+    "lastUpdate": "2026-12-16"
   },
   "NORDIC": {
-    "value": 1885.84,
-    "previous": 1874.59,
-    "change": 0.6,
-    "lastUpdate": "2026-12-15"
+    "value": 1906.58,
+    "previous": 1885.84,
+    "change": 1.1,
+    "lastUpdate": "2026-12-16"
   },
   "EXPLORATION": {
-    "value": 15.68,
-    "previous": 15.77,
-    "change": -0.6,
-    "lastUpdate": "2026-12-15"
+    "value": 15.55,
+    "previous": 15.68,
+    "change": -0.8,
+    "lastUpdate": "2026-12-16"
   },
   "LUXURY": {
-    "value": 77054129.26,
-    "previous": 75101490.51,
+    "value": 79057536.62,
+    "previous": 77054129.26,
     "change": 2.6,
-    "lastUpdate": "2026-12-15"
+    "lastUpdate": "2026-12-16"
   },
   "HERITAGE": {
     "value": 14.65,
-    "previous": 14.55,
-    "change": 0.7,
-    "lastUpdate": "2026-12-15"
+    "previous": 14.65,
+    "change": 0,
+    "lastUpdate": "2026-12-16"
   }
 }
