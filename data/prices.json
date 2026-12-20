@@ -1,86 +1,86 @@
 {
   "isl-hr": {
-    "price": 377540279.09,
-    "change": 2.63
+    "price": 384767219.98,
+    "change": 1.91
   },
   "ki-no-bi": {
-    "price": 1188807683.57,
-    "change": 1.53
+    "price": 1204652898.81,
+    "change": 1.33
   },
   "indlovu": {
-    "price": 323357.73,
-    "change": -0.04
+    "price": 327346.62,
+    "change": 1.23
   },
   "cape-saint": {
-    "price": 999899.57,
-    "change": 0.7
+    "price": 1004121.69,
+    "change": 0.42
   },
   "canaima": {
-    "price": 5396292.52,
-    "change": 0.85
+    "price": 5540417.38,
+    "change": 2.67
   },
   "nordes": {
-    "price": 2256600.61,
-    "change": 1.5
-  },
-  "jr-fl": {
-    "price": 4984641.53,
-    "change": 2.61
-  },
-  "papa-salt": {
-    "price": 300638852.69,
-    "change": 1.25
-  },
-  "xoriguer": {
-    "price": 113716.14,
-    "change": 0.79
-  },
-  "poseidon": {
-    "price": 2012185488.7,
+    "price": 2351223.88,
     "change": 4.19
   },
+  "jr-fl": {
+    "price": 5108579.08,
+    "change": 2.49
+  },
+  "papa-salt": {
+    "price": 313022241.11,
+    "change": 4.12
+  },
+  "xoriguer": {
+    "price": 114432.6,
+    "change": 0.63
+  },
+  "poseidon": {
+    "price": 2063568864.43,
+    "change": 2.55
+  },
   "melagorai": {
-    "price": 880051.91,
-    "change": 0.57
+    "price": 888626.07,
+    "change": 0.97
   },
   "portofino-winter": {
-    "price": 4225947949.47,
-    "change": 4.4
+    "price": 4376560383.52,
+    "change": 3.56
   },
   "amuerte-white": {
-    "price": 50853.5,
-    "change": 2.32
+    "price": 51507.23,
+    "change": 1.29
   },
   "bareksten-botanical": {
-    "price": 39990.15,
-    "change": 3.3
+    "price": 41061.31,
+    "change": 2.68
   },
   "bareksten-double": {
-    "price": 34549.45,
-    "change": 0.53
+    "price": 35517.6,
+    "change": 2.8
   },
   "son-of-a-birch": {
-    "price": 43623.58,
-    "change": 1.7
+    "price": 44337.3,
+    "change": 1.64
   },
   "rupis": {
-    "price": 290220.86,
-    "change": 1.47
+    "price": 295624.65,
+    "change": 1.86
   },
   "gordon": {
-    "price": 25.09,
-    "change": -1.24
+    "price": 25.19,
+    "change": 0.41
   },
   "sipsmith": {
-    "price": 677791.23,
-    "change": 0.18
+    "price": 695665.11,
+    "change": 2.64
   },
   "malfy-rosa": {
-    "price": 5982.56,
-    "change": -0.42
+    "price": 6013.06,
+    "change": 0.51
   },
   "castelgy": {
-    "price": 1829.6,
-    "change": 0.66
+    "price": 1829.51,
+    "change": -0.01
   }
 }
