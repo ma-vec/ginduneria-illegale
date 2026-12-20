@@ -1,62 +1,62 @@
 {
   "ESG": {
-    "value": 241644.23,
-    "previous": 242280.22,
-    "change": -0.26,
-    "lastUpdate": "2026-12-19"
+    "value": 244906.43,
+    "previous": 241644.23,
+    "change": 1.35,
+    "lastUpdate": "2026-12-20"
   },
   "EMERGING": {
-    "value": 1972678.41,
-    "previous": 1953146.94,
-    "change": 1,
-    "lastUpdate": "2026-12-19"
+    "value": 1984514.48,
+    "previous": 1972678.41,
+    "change": 0.6,
+    "lastUpdate": "2026-12-20"
   },
   "ART": {
-    "value": 6385663.7,
-    "previous": 6254322.92,
-    "change": 2.1,
-    "lastUpdate": "2026-12-19"
+    "value": 6545305.29,
+    "previous": 6385663.7,
+    "change": 2.5,
+    "lastUpdate": "2026-12-20"
   },
   "SEA": {
-    "value": 198917601.11,
-    "previous": 200926869.81,
-    "change": -1,
-    "lastUpdate": "2026-12-19"
+    "value": 203890541.14,
+    "previous": 198917601.11,
+    "change": 2.5,
+    "lastUpdate": "2026-12-20"
   },
   "TRADITION": {
-    "value": 241644.23,
-    "previous": 242280.22,
-    "change": -0.26,
-    "lastUpdate": "2026-12-19"
+    "value": 244906.43,
+    "previous": 241644.23,
+    "change": 1.35,
+    "lastUpdate": "2026-12-20"
   },
   "BOTANICALS": {
-    "value": 76575832.24,
-    "previous": 77349325.49,
-    "change": -1,
-    "lastUpdate": "2026-12-19"
+    "value": 78490228.05,
+    "previous": 76575832.24,
+    "change": 2.5,
+    "lastUpdate": "2026-12-20"
   },
   "NORDIC": {
-    "value": 2116.05,
-    "previous": 2130.97,
-    "change": -0.7,
-    "lastUpdate": "2026-12-19"
+    "value": 2152.02,
+    "previous": 2116.05,
+    "change": 1.7,
+    "lastUpdate": "2026-12-20"
   },
   "EXPLORATION": {
-    "value": 14.36,
-    "previous": 14.46,
+    "value": 14.26,
+    "previous": 14.36,
     "change": -0.7,
-    "lastUpdate": "2026-12-19"
+    "lastUpdate": "2026-12-20"
   },
   "LUXURY": {
-    "value": 103905347.92,
-    "previous": 104848988.82,
-    "change": -0.9,
-    "lastUpdate": "2026-12-19"
+    "value": 106606886.97,
+    "previous": 103905347.92,
+    "change": 2.6,
+    "lastUpdate": "2026-12-20"
   },
   "HERITAGE": {
-    "value": 13.86,
-    "previous": 13.99,
+    "value": 13.74,
+    "previous": 13.86,
     "change": -0.9,
-    "lastUpdate": "2026-12-19"
+    "lastUpdate": "2026-12-20"
   }
 }
