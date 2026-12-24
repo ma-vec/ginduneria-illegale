@@ -1,86 +1,86 @@
 {
   "isl-hr": {
-    "price": 477108538.73,
-    "change": 3.08
+    "price": 488604859.87,
+    "change": 2.41
   },
   "ki-no-bi": {
-    "price": 1545187950.85,
-    "change": 2.26
-  },
-  "indlovu": {
-    "price": 336107.72,
-    "change": -0.41
-  },
-  "cape-saint": {
-    "price": 1153937.06,
-    "change": 1.71
-  },
-  "canaima": {
-    "price": 6673647.47,
-    "change": 2.77
-  },
-  "nordes": {
-    "price": 3018854.64,
-    "change": 4.22
-  },
-  "jr-fl": {
-    "price": 5977676.09,
-    "change": 3.15
-  },
-  "papa-salt": {
-    "price": 402243768.02,
-    "change": 3.26
-  },
-  "xoriguer": {
-    "price": 129111.58,
-    "change": 1.06
-  },
-  "poseidon": {
-    "price": 2655822864.76,
-    "change": 3.55
-  },
-  "melagorai": {
-    "price": 1044978.09,
-    "change": 1.88
-  },
-  "portofino-winter": {
-    "price": 6033782368.68,
-    "change": 4.08
-  },
-  "amuerte-white": {
-    "price": 50748.53,
-    "change": 0.71
-  },
-  "bareksten-botanical": {
-    "price": 46974.47,
+    "price": 1592589936.65,
     "change": 3.07
   },
+  "indlovu": {
+    "price": 338794.95,
+    "change": 0.8
+  },
+  "cape-saint": {
+    "price": 1182043.14,
+    "change": 2.44
+  },
+  "canaima": {
+    "price": 6714745.61,
+    "change": 0.62
+  },
+  "nordes": {
+    "price": 3101184.01,
+    "change": 2.73
+  },
+  "jr-fl": {
+    "price": 6163693.3,
+    "change": 3.11
+  },
+  "papa-salt": {
+    "price": 417080997.04,
+    "change": 3.69
+  },
+  "xoriguer": {
+    "price": 129284.23,
+    "change": 0.13
+  },
+  "poseidon": {
+    "price": 2767361583.76,
+    "change": 4.2
+  },
+  "melagorai": {
+    "price": 1062763.21,
+    "change": 1.7
+  },
+  "portofino-winter": {
+    "price": 6180296050.58,
+    "change": 2.43
+  },
+  "amuerte-white": {
+    "price": 51806.84,
+    "change": 2.09
+  },
+  "bareksten-botanical": {
+    "price": 47568.63,
+    "change": 1.26
+  },
   "bareksten-double": {
-    "price": 43112.86,
-    "change": 0.74
+    "price": 43851.98,
+    "change": 1.71
   },
   "son-of-a-birch": {
-    "price": 50230.79,
-    "change": 2.75
-  },
-  "rupis": {
-    "price": 350913.07,
+    "price": 51071.59,
     "change": 1.67
   },
+  "rupis": {
+    "price": 351209.67,
+    "change": 0.08
+  },
   "gordon": {
-    "price": 25.86,
-    "change": 0.91
+    "price": 26.03,
+    "change": 0.64
   },
   "sipsmith": {
-    "price": 815741.58,
-    "change": 1.98
+    "price": 819626.95,
+    "change": 0.48
   },
   "malfy-rosa": {
-    "price": 6313.4,
-    "change": -0.73
+    "price": 6449.28,
+    "change": 2.15
   },
   "castelgy": {
-    "price": 1992.1,
-    "change": 0.86
+    "price": 1989.57,
+    "change": -0.13
   }
 }
