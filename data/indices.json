@@ -1,62 +1,62 @@
 {
   "ESG": {
-    "value": 305175.38,
-    "previous": 301370.58,
-    "change": 1.26,
+    "value": 309295.25,
+    "previous": 305175.38,
+    "change": 1.35,
     "lastUpdate": "2026-12-26"
   },
   "EMERGING": {
-    "value": 2180961.08,
-    "previous": 2165800.48,
-    "change": 0.7,
+    "value": 2202770.69,
+    "previous": 2180961.08,
+    "change": 1,
     "lastUpdate": "2026-12-26"
   },
   "ART": {
-    "value": 8956988.06,
-    "previous": 8859533.19,
-    "change": 1.1,
+    "value": 9064471.92,
+    "previous": 8956988.06,
+    "change": 1.2,
     "lastUpdate": "2026-12-26"
   },
   "SEA": {
-    "value": 307141134.98,
-    "previous": 299649887.79,
+    "value": 314819663.35,
+    "previous": 307141134.98,
     "change": 2.5,
     "lastUpdate": "2026-12-26"
   },
   "TRADITION": {
-    "value": 305175.38,
-    "previous": 301370.58,
-    "change": 1.26,
+    "value": 309295.25,
+    "previous": 305175.38,
+    "change": 1.35,
     "lastUpdate": "2026-12-26"
   },
   "BOTANICALS": {
-    "value": 118237842.66,
-    "previous": 115353992.84,
+    "value": 121193788.73,
+    "previous": 118237842.66,
     "change": 2.5,
     "lastUpdate": "2026-12-26"
   },
   "NORDIC": {
-    "value": 2812.65,
-    "previous": 2765.63,
-    "change": 1.7,
+    "value": 2863.28,
+    "previous": 2812.65,
+    "change": 1.8,
     "lastUpdate": "2026-12-26"
   },
   "EXPLORATION": {
-    "value": 12.49,
-    "previous": 12.58,
+    "value": 12.4,
+    "previous": 12.49,
     "change": -0.7,
     "lastUpdate": "2026-12-26"
   },
   "LUXURY": {
-    "value": 157866631.8,
-    "previous": 153866112.87,
+    "value": 161971164.23,
+    "previous": 157866631.8,
     "change": 2.6,
     "lastUpdate": "2026-12-26"
   },
   "HERITAGE": {
-    "value": 13.66,
-    "previous": 13.7,
-    "change": -0.3,
+    "value": 13.65,
+    "previous": 13.66,
+    "change": -0.1,
     "lastUpdate": "2026-12-26"
   }
 }
