@@ -1,62 +1,62 @@
 {
   "ESG": {
-    "value": 380496.06,
-    "previous": 375381.49,
-    "change": 1.36,
-    "lastUpdate": "2026-12-31"
+    "value": 385490.07,
+    "previous": 380496.06,
+    "change": 1.31,
+    "lastUpdate": "2027-01-01"
   },
   "EMERGING": {
-    "value": 2618619.55,
-    "previous": 2577381.45,
-    "change": 1.6,
-    "lastUpdate": "2026-12-31"
+    "value": 2657898.84,
+    "previous": 2618619.55,
+    "change": 1.5,
+    "lastUpdate": "2027-01-01"
   },
   "ART": {
-    "value": 11994835.52,
-    "previous": 11782746.09,
-    "change": 1.8,
-    "lastUpdate": "2026-12-31"
+    "value": 12198747.72,
+    "previous": 11994835.52,
+    "change": 1.7,
+    "lastUpdate": "2027-01-01"
   },
   "SEA": {
-    "value": 455952741.21,
-    "previous": 444831942.64,
+    "value": 467351559.74,
+    "previous": 455952741.21,
     "change": 2.5,
-    "lastUpdate": "2026-12-31"
+    "lastUpdate": "2027-01-01"
   },
   "TRADITION": {
-    "value": 380496.06,
-    "previous": 375381.49,
-    "change": 1.36,
-    "lastUpdate": "2026-12-31"
+    "value": 385490.07,
+    "previous": 380496.06,
+    "change": 1.31,
+    "lastUpdate": "2027-01-01"
   },
   "BOTANICALS": {
-    "value": 175524742.02,
-    "previous": 171243650.75,
+    "value": 179912860.57,
+    "previous": 175524742.02,
     "change": 2.5,
-    "lastUpdate": "2026-12-31"
+    "lastUpdate": "2027-01-01"
   },
   "NORDIC": {
-    "value": 3339.77,
-    "previous": 3309.98,
-    "change": 0.9,
-    "lastUpdate": "2026-12-31"
+    "value": 3363.15,
+    "previous": 3339.77,
+    "change": 0.7,
+    "lastUpdate": "2027-01-01"
   },
   "EXPLORATION": {
-    "value": 11.09,
-    "previous": 11.17,
+    "value": 11.01,
+    "previous": 11.09,
     "change": -0.7,
-    "lastUpdate": "2026-12-31"
+    "lastUpdate": "2027-01-01"
   },
   "LUXURY": {
-    "value": 238038999.12,
-    "previous": 232006821.75,
+    "value": 244228013.1,
+    "previous": 238038999.12,
     "change": 2.6,
-    "lastUpdate": "2026-12-31"
+    "lastUpdate": "2027-01-01"
   },
   "HERITAGE": {
-    "value": 14.04,
-    "previous": 14.08,
+    "value": 14,
+    "previous": 14.04,
     "change": -0.3,
-    "lastUpdate": "2026-12-31"
+    "lastUpdate": "2027-01-01"
   }
 }
